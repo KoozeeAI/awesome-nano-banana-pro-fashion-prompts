@@ -1,5 +1,5 @@
 {
-  "case_count": 17,
+  "case_count": 22,
   "cases": [
     {
       "content_category": "Fashion Editorial",
@@ -14,6 +14,17 @@
     },
     {
       "content_category": "Fashion Editorial",
+      "fashion_use_case": "Surreal fashion editorial showcasing a dramatic silk gown and its scale, fabric, and movement",
+      "filename": "crimson-silk-gown-surreal-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-pro",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana Pro",
+      "source_path": "cases/crimson-silk-gown-surreal-fashion-editorial.md",
+      "title": "Crimson Silk Gown Surreal Fashion Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
       "fashion_use_case": "Red-carpet fashion editorial",
       "filename": "crystal-couture-gown-red-carpet-editorial.md",
       "media_type": "Image",
@@ -22,6 +33,17 @@
       "raw_model": "Nano Banana Pro",
       "source_path": "cases/crystal-couture-gown-red-carpet-editorial.md",
       "title": "Crystal Couture Gown Red Carpet Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Fashion Editorial",
+      "filename": "embroidered-saree-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-pro",
+      "product_category": "Mixed Fashion",
+      "raw_model": "Nano Banana Pro",
+      "source_path": "cases/embroidered-saree-fashion-editorial.md",
+      "title": "Embroidered Saree Fashion Editorial"
     },
     {
       "content_category": "Product Photo",
@@ -167,6 +189,17 @@
       "title": "Sheer White Top Desert Fashion Editorial"
     },
     {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Surreal haute couture fashion editorial",
+      "filename": "surreal-blue-floral-gown-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-pro",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana Pro",
+      "source_path": "cases/surreal-blue-floral-gown-editorial.md",
+      "title": "Surreal Blue Floral Gown Editorial"
+    },
+    {
       "content_category": "Campaign Poster",
       "fashion_use_case": "Streetwear fashion editorial poster",
       "filename": "urban-streetwear-campaign-poster.md",
@@ -178,6 +211,17 @@
       "title": "Urban Streetwear Campaign Poster"
     },
     {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Surreal fashion editorial featuring a sculptural whipped cream dress",
+      "filename": "whipped-cream-dress-surreal-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-pro",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana Pro",
+      "source_path": "cases/whipped-cream-dress-surreal-fashion-editorial.md",
+      "title": "Whipped Cream Dress Surreal Fashion Editorial"
+    },
+    {
       "content_category": "Flat Lay",
       "fashion_use_case": "Scarf product photography",
       "filename": "wool-scarf-flat-lay-product-photo.md",
@@ -187,6 +231,17 @@
       "raw_model": "Nano Banana Pro",
       "source_path": "cases/wool-scarf-flat-lay-product-photo.md",
       "title": "Wool Scarf Flat Lay Product Photo"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Fashion editorial",
+      "filename": "yellow-corset-dress-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-pro",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana Pro",
+      "source_path": "cases/yellow-corset-dress-fashion-editorial.md",
+      "title": "Yellow Corset Dress Fashion Editorial"
     }
   ],
   "generated_from": "KoozeeAI/ai-fashion-prompts",

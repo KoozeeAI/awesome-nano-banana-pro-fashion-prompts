@@ -11,15 +11,20 @@ Explore prompts by their primary fashion output type.
 - [Gold Curb Chain Jewelry Product Photo](../cases/gold-curb-chain-jewelry-product-photo.md)
 - [Platinum Solitaire Ring Catalogue Photo](../cases/platinum-solitaire-ring-catalogue-photo.md)
 
-### Fashion Editorial (7)
+### Fashion Editorial (12)
 
 - [Charcoal Overcoat Street Style Editorial](../cases/charcoal-overcoat-street-style-editorial.md)
+- [Crimson Silk Gown Surreal Fashion Editorial](../cases/crimson-silk-gown-surreal-fashion-editorial.md)
 - [Crystal Couture Gown Red Carpet Editorial](../cases/crystal-couture-gown-red-carpet-editorial.md)
+- [Embroidered Saree Fashion Editorial](../cases/embroidered-saree-fashion-editorial.md)
 - [Olive Corduroy Suit Fashion Editorial](../cases/olive-corduroy-suit-fashion-editorial.md)
 - [Sculptural Gown Fashion Editorial](../cases/sculptural-gown-fashion-editorial.md)
 - [Sculptural Ice Dress Fashion Editorial](../cases/sculptural-ice-dress-fashion-editorial.md)
 - [Sheer Black Top Fashion Editorial](../cases/sheer-black-top-fashion-editorial.md)
 - [Sheer White Top Desert Fashion Editorial](../cases/sheer-white-top-desert-fashion-editorial.md)
+- [Surreal Blue Floral Gown Editorial](../cases/surreal-blue-floral-gown-editorial.md)
+- [Whipped Cream Dress Surreal Fashion Editorial](../cases/whipped-cream-dress-surreal-fashion-editorial.md)
+- [Yellow Corset Dress Fashion Editorial](../cases/yellow-corset-dress-fashion-editorial.md)
 
 ### Campaign Poster (1)
 

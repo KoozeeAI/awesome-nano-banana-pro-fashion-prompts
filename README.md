@@ -41,10 +41,10 @@ Nano Banana Pro is an AI image generation model. In fashion workflows, it can su
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 17 |
-| Image Prompts | 17 |
+| Total Prompts | 22 |
+| Image Prompts | 22 |
 | Product Categories | 8 |
-| Fashion Use Cases | 15 |
+| Fashion Use Cases | 19 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -80,7 +80,42 @@ Street style fashion photograph of a man in his late twenties walking across a w
 
 ---
 
-### No. 2: Crystal Couture Gown Red Carpet Editorial
+### No. 2: Crimson Silk Gown Surreal Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYyRMbWWsAADZk2.jpg" width="460" alt="Crimson Silk Gown Surreal Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Surreal fashion editorial showcasing a dramatic silk gown and its scale, fabric, and movement · Image.
+
+#### 💬 Prompt Preview
+
+```
+{
+  "vibe_title_en": "The Surreal Purgatory Where Crimson Silk Meets the Sky",
+  "master_prompt": "A hyper-realistic surreal editorial. The Protagonist is suspended mid-air, gripping thick, frayed hemp ropes hanging from an unseen theatrical rigging. The subject maintains a deadpan, perfectly symmetrical, penetrating gaze directly into the lens, featuring soft, immaculate beauty lighting on the face with visible skin pores. They wear an unimaginably massive crimson red silk garment that defies physics, acting as a high-budget practical effect; thousands of yards of heavy fabric violently billow in the thermal wind, cascading down toward a cracked salt flat. Low-angle dynamic composition against a fiery sunset sky with sweeping clouds. Cinematic lighting: Rembrandt key light cutting through the wind, volumetric haze. Shot on Hasselblad H6D-100c, 45mm lens, f/5.6, capturing micro-details of rough rope and sheer silk weave. Rich Kodak Portra 800 film grain, masterful color grading, monume
+```
+...
+
+**[View full prompt →](./cases/crimson-silk-gown-surreal-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Nano Banana Pro
+- **Media Type:** Image
+- **Fashion Use Case:** Surreal fashion editorial showcasing a dramatic silk gown and its scale, fabric, and movement
+- **Content Category:** Fashion Editorial
+- **Product Category:** Dress
+- **Creator:** timedoctor.eth (@timedoctor_nft)
+- **Source:** [View original source](https://x.com/timedoctor_nft/status/2129236371344597288)
+
+---
+
+### No. 3: Crystal Couture Gown Red Carpet Editorial
 
 #### 🖼️ Result Preview
 
@@ -117,7 +152,41 @@ Place her standing gracefully on the grand cream-colored staircase of a prestigi
 
 ---
 
-### No. 3: Emerald Ring Studio Product Commercial
+### No. 4: Embroidered Saree Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HRDgT-YbgAA9DW4.jpg" width="460" alt="Embroidered Saree Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Fashion Editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+𝗥𝗼𝘀𝗲𝘀, 𝗥𝗲𝗱 & 𝗥𝗼𝗺𝗮𝗻𝗰𝗲 🌹❤️✨
+𝗖𝗿𝗲𝗮𝘁𝗲 𝗮𝗻 𝘂𝗹𝘁𝗿𝗮-𝗽𝗵𝗼𝘁𝗼𝗿𝗲𝗮𝗹𝗶𝘀𝘁𝗶𝗰 𝟵:𝟭𝟲 𝘃𝗲𝗿𝘁𝗶𝗰𝗮𝗹 𝗳𝗮𝘀𝗵𝗶𝗼𝗻 𝗽𝗼𝗿𝘁𝗿𝗮𝗶𝘁, 𝗽𝗿𝗲𝘀𝗲𝗿𝘃𝗶𝗻𝗴 𝘁𝗵𝗲 𝗲𝘅𝗮𝗰𝘁 𝘀𝗮𝗺𝗲 𝗽𝗼𝘀𝗲, 𝗯𝗼𝗱𝘆 𝗽𝗼𝘀𝘁𝘂𝗿𝗲, 𝗵𝗲𝗮𝗱 𝗮𝗻𝗴𝗹𝗲, 𝘀𝗶𝗱𝗲-𝗽𝗿𝗼𝗳𝗶𝗹𝗲 𝗱𝗶𝗿𝗲𝗰𝘁𝗶𝗼𝗻, 𝗵𝗮𝗻𝗱 𝗽𝗹𝗮𝗰𝗲𝗺𝗲𝗻𝘁, 𝗯𝗼𝘂𝗾𝘂𝗲𝘁 𝗽𝗼𝘀𝗶𝘁𝗶𝗼𝗻, 𝘀𝗵𝗼𝘂𝗹𝗱𝗲𝗿 𝗮𝗻𝗴𝗹𝗲, 𝗵𝗮𝗶𝗿𝘀𝘁𝘆𝗹𝗲 𝘀𝗶𝗹𝗵𝗼𝘂𝗲𝘁𝘁𝗲, 𝗰𝗮𝗺𝗲𝗿𝗮 𝗽𝗲𝗿𝘀𝗽𝗲𝗰𝘁𝗶𝘃𝗲 𝗮𝗻𝗱 𝗼𝘃𝗲𝗿𝗮𝗹𝗹 𝗰𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗶𝗼𝗻 𝗼𝗳 𝘁𝗵𝗲 𝗽𝗿𝗼𝘃𝗶𝗱𝗲𝗱 𝗽𝗵𝗼𝘁𝗼. 𝗔 𝗴𝗿𝗮𝗰𝗲𝗳𝘂𝗹 𝘆𝗼𝘂𝗻𝗴 𝗜𝗻𝗱𝗶𝗮𝗻 𝘄𝗼𝗺𝗮𝗻 𝘀𝘁𝗮𝗻𝗱𝘀 𝗼𝗻 𝗮 𝗹𝗶𝘃𝗲𝗹𝘆 𝘂𝗿𝗯𝗮𝗻 𝘀𝘁𝗿𝗲𝗲𝘁, 𝗰𝗮𝗽𝘁𝘂𝗿𝗲𝗱 𝗳𝗿𝗼𝗺 𝗯𝗲𝗵𝗶𝗻𝗱 𝗶𝗻 𝗮 𝘀𝗼𝗽𝗵𝗶𝘀𝘁𝗶𝗰𝗮𝘁𝗲𝗱 𝘁𝗵𝗿𝗲𝗲-𝗾𝘂𝗮𝗿𝘁𝗲𝗿 𝗯𝗮𝗰𝗸 𝗽𝗼𝘀𝗲, 𝗵𝗲𝗿 𝗳𝗮𝗰𝗲 𝘁𝘂𝗿𝗻𝗲𝗱 𝗴𝗲𝗻𝘁𝗹𝘆 𝘁𝗼𝘄𝗮𝗿𝗱 𝘁𝗵𝗲 𝗹𝗲𝗳𝘁 𝗶𝗻 𝗮 𝘀𝗼𝗳𝘁 𝘀𝗶𝗱𝗲 𝗽𝗿𝗼𝗳𝗶𝗹𝗲 𝘄𝗵𝗶𝗹𝗲 𝗹𝗼𝗼𝗸𝗶𝗻𝗴 𝗱𝗼𝘄𝗻𝘄𝗮𝗿𝗱 𝘁𝗼𝘄𝗮𝗿𝗱 𝗮 𝘀𝗶𝗻𝗴𝗹𝗲 𝗿𝗲𝗱 𝗿𝗼𝘀𝗲 𝗵𝗲𝗹𝗱 𝗱𝗲𝗹𝗶𝗰𝗮𝘁𝗲𝗹𝘆 𝗶𝗻 𝗵𝗲𝗿 𝗿𝗮𝗶𝘀𝗲𝗱 𝗵𝗮𝗻𝗱. 𝗛𝗲𝗿 𝗼𝘁𝗵𝗲𝗿 𝗮𝗿𝗺 𝗻𝗮𝘁𝘂𝗿𝗮𝗹𝗹𝘆 𝘀𝘂𝗽𝗽𝗼𝗿𝘁𝘀 𝗮 𝗹𝗮𝗿𝗴𝗲 𝗯𝗼𝘂𝗾𝘂𝗲𝘁 𝗼𝗳 𝗳𝗿𝗲𝘀𝗵 𝗱𝗲𝗲𝗽-𝗿𝗲𝗱 𝗿𝗼𝘀𝗲𝘀 𝗽𝗼𝘀𝗶𝘁𝗶𝗼𝗻𝗲𝗱 𝗮𝘁 𝗵𝗲𝗿 𝗹𝗲𝗳𝘁 𝘀𝗶𝗱𝗲 𝗲𝘅𝗮𝗰𝘁𝗹𝘆 𝗮𝘀 𝘀𝗵𝗼𝘄𝗻. 𝗞𝗲𝗲𝗽 𝘁𝗵𝗲 𝗲𝗹𝗲𝗴𝗮𝗻𝘁 𝗹𝗼𝘄 𝘁𝗲𝘅𝘁𝘂𝗿𝗲𝗱 𝗯𝘂𝗻 𝘄𝗶𝘁𝗵 𝗮 𝗳𝗲𝘄 𝗹𝗼𝗼𝘀𝗲 𝗳𝗮𝗰𝗲-𝗳𝗿𝗮𝗺𝗶𝗻𝗴 𝘀𝘁𝗿𝗮𝗻𝗱𝘀, 𝗿𝗲𝗳𝗶𝗻𝗲𝗱 𝗻𝗮𝘁𝘂𝗿𝗮𝗹 𝗺𝗮𝗸𝗲𝘂𝗽, 𝘀𝗼𝗳𝘁𝗹𝘆 𝗱𝗲𝗳𝗶𝗻𝗲𝗱 𝗲𝘆𝗲𝘀, 𝗿𝗼𝘀𝘆 𝗹𝗶𝗽𝘀 𝗮𝗻𝗱 𝗿𝗲𝗮𝗹𝗶𝘀𝘁𝗶𝗰 𝘄𝗮𝗿𝗺 𝗹𝘂𝗺𝗶𝗻𝗼𝘂𝘀 𝗜𝗻𝗱𝗶𝗮𝗻 𝘀𝗸𝗶𝗻. 𝗗𝗿𝗲𝘀𝘀 𝗵𝗲𝗿 𝗶𝗻 𝗮𝗻 𝗲𝗹𝗲𝗴𝗮𝗻𝘁 𝗶𝘃𝗼𝗿𝘆-𝘄𝗵𝗶𝘁𝗲 𝗹𝗶𝗴𝗵𝘁𝘄𝗲𝗶𝗴𝗵𝘁 𝘀𝗮𝗿𝗲𝗲 𝘄𝗶𝘁𝗵 𝗮 𝘀𝗵𝗲𝗲𝗿 𝘁𝗿𝗮𝗻𝘀𝗹𝘂𝗰𝗲𝗻𝘁 𝘁𝗲𝘅𝘁𝘂𝗿𝗲, 𝗱𝗲𝗹𝗶𝗰𝗮𝘁𝗲 𝘀𝗰𝗮𝘁𝘁𝗲𝗿𝗲𝗱 𝗿𝗲𝗱 𝗳𝗹𝗼𝗿𝗮𝗹 𝗲𝗺𝗯𝗿𝗼𝗶𝗱𝗲𝗿𝘆
+```
+...
+
+**[View full prompt →](./cases/embroidered-saree-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Nano Banana Pro
+- **Media Type:** Image
+- **Fashion Use Case:** Fashion Editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** WeWant Mars (@Madhuribhai)
+- **Source:** [View original source](https://x.com/Madhuribhai/status/2094420473132281951)
+
+---
+
+### No. 5: Emerald Ring Studio Product Commercial
 
 #### 🖼️ Result Preview
 
@@ -149,7 +218,7 @@ Dramatic macro photograph of a gold ring set with a deep green emerald-cut stone
 
 ---
 
-### No. 4: Fabric Tote Product Photo
+### No. 6: Fabric Tote Product Photo
 
 #### 🖼️ Result Preview
 
@@ -181,7 +250,7 @@ A structured pale fabric tote stands on draped canvas with both handles upright.
 
 ---
 
-### No. 5: Gold Curb Chain Jewelry Product Photo
+### No. 7: Gold Curb Chain Jewelry Product Photo
 
 #### 🖼️ Result Preview
 
@@ -213,7 +282,7 @@ Macro photograph of a heavy 18k yellow gold curb chain coiled loosely on a slab 
 
 ---
 
-### No. 6: Gold Rings and Bracelet Editorial
+### No. 8: Gold Rings and Bracelet Editorial
 
 #### 🖼️ Result Preview
 
@@ -245,7 +314,7 @@ Editorial jewellery photograph of a hand at rest against a warm terracotta plast
 
 ---
 
-### No. 7: Ivory Linen Suit Studio Lookbook
+### No. 9: Ivory Linen Suit Studio Lookbook
 
 #### 🖼️ Result Preview
 
@@ -277,7 +346,7 @@ Editorial fashion lookbook photograph, full length, of a woman with dark curly h
 
 ---
 
-### No. 8: Minimal Tailoring Daylight Lookbook
+### No. 10: Minimal Tailoring Daylight Lookbook
 
 #### 🖼️ Result Preview
 
@@ -309,7 +378,7 @@ Minimalist fashion lookbook photograph of a woman with short black hair seated s
 
 ---
 
-### No. 9: Olive Corduroy Suit Fashion Editorial
+### No. 11: Olive Corduroy Suit Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -341,7 +410,7 @@ A young man with slightly longer dark hair and green eyes; full body, looking in
 
 ---
 
-### No. 10: Platinum Solitaire Ring Catalogue Photo
+### No. 12: Platinum Solitaire Ring Catalogue Photo
 
 #### 🖼️ Result Preview
 
@@ -373,7 +442,7 @@ Macro product photograph of a platinum solitaire ring with a brilliant-cut diamo
 
 ---
 
-### No. 11: Sage Green Handbag Citrus Flat Lay
+### No. 13: Sage Green Handbag Citrus Flat Lay
 
 #### 🖼️ Result Preview
 
@@ -405,7 +474,7 @@ Top-down flat lay of a sage green leather handbag placed inside a rustic wooden 
 
 ---
 
-### No. 12: Sculptural Gown Fashion Editorial
+### No. 14: Sculptural Gown Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -440,7 +509,7 @@ A curated AI fashion prompt for Dress · Surreal high-fashion editorial showcasi
 
 ---
 
-### No. 13: Sculptural Ice Dress Fashion Editorial
+### No. 15: Sculptural Ice Dress Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -475,7 +544,7 @@ A curated AI fashion prompt for Dress · Surreal avant-garde fashion editorial �
 
 ---
 
-### No. 14: Sheer Black Top Fashion Editorial
+### No. 16: Sheer Black Top Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -507,7 +576,7 @@ Soft glam fashion editorial. A young woman with short platinum blonde pixie and 
 
 ---
 
-### No. 15: Sheer White Top Desert Fashion Editorial
+### No. 17: Sheer White Top Desert Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -544,7 +613,42 @@ Both hands on back of neck, one hand on mouth, lean forward, squatting, hand on 
 
 ---
 
-### No. 16: Urban Streetwear Campaign Poster
+### No. 18: Surreal Blue Floral Gown Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HZHGVw5WgAAC9V6.jpg" width="460" alt="Surreal Blue Floral Gown Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Surreal haute couture fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+{
+  "vibe_title_en": "Blooming Blue Hope Behind Shattered Glass",
+  "master_prompt": "A universal photography template. The Protagonist captured in a voyeuristic glimpse, shot through heavily occluding cracked glass covered in condensation. Captured on a Hasselblad H6D-100c with a 200mm f/2.8 telephoto lens to severely compress the space. The Visionary: The subject has a hopeful and determined expression, looking slightly upward toward a singular, volumetric shaft of pale moonlight. They are enveloped in an impossible, surreal high-budget practical effect garment: massive, oversized structural blue flowers crafted from sheer, luminescent organza and spun glass that possess physical weight and cast realistic shadows. The setting is an abandoned, flooded Victorian glasshouse at midnight. Practical floating dust motes and airborne water droplets catch the cool light, mimicking suspended stars. Avant-garde hair styling: extremely long, sculptural wet-look waves cascading gracefully and int
+```
+...
+
+**[View full prompt →](./cases/surreal-blue-floral-gown-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Nano Banana Pro
+- **Media Type:** Image
+- **Fashion Use Case:** Surreal haute couture fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Dress
+- **Creator:** timedoctor.eth (@timedoctor_nft)
+- **Source:** [View original source](https://x.com/timedoctor_nft/status/2130702181472911863)
+
+---
+
+### No. 19: Urban Streetwear Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -578,7 +682,42 @@ The background is a high-contrast graphic design poster style with large vertica
 
 ---
 
-### No. 17: Wool Scarf Flat Lay Product Photo
+### No. 20: Whipped Cream Dress Surreal Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HQ6WmJ_W8AAN4WY.jpg" width="460" alt="Whipped Cream Dress Surreal Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Surreal fashion editorial featuring a sculptural whipped cream dress · Image.
+
+#### 💬 Prompt Preview
+
+```
+{
+  "vibe_title_en": "Synthetic Confectionery Dream",
+  "master_prompt": "A hyper-realistic, avant-garde editorial photograph shot on a Hasselblad H6D-100c with an 80mm f/1.4 lens. Framed 'Through the Element': the camera shoots through a foreground of frosting-smeared glass and hanging spun-sugar webs, creating deep optical layers. THE SUBJECT: A cyber-ethereal protagonist with uncanny symmetry and slightly plasticized, synthetic-looking skin that still reveals microscopic pores under close macro inspection, staring directly into the lens with a piercing, post-human gaze. They are sitting regally atop a giant, realistic chocolate cupcake base. Their haute-couture dress transitions seamlessly into mountains of hyper-glossy, heavy white whipped cream and meringue, adorned with oversized, hyper-realistic, dripping wet maraschino cherries and a chunky gold chain necklace. THE SETTING: A dark, incredibly busy and cluttered industrial patisserie laboratory. The background is a dense chaos o
+```
+...
+
+**[View full prompt →](./cases/whipped-cream-dress-surreal-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Nano Banana Pro
+- **Media Type:** Image
+- **Fashion Use Case:** Surreal fashion editorial featuring a sculptural whipped cream dress
+- **Content Category:** Fashion Editorial
+- **Product Category:** Dress
+- **Creator:** timedoctor.eth (@timedoctor_nft)
+- **Source:** [View original source](https://x.com/timedoctor_nft/status/2093776464126558457)
+
+---
+
+### No. 21: Wool Scarf Flat Lay Product Photo
 
 #### 🖼️ Result Preview
 
@@ -608,6 +747,38 @@ Lay a rolled wool scarf diagonally across pale blue silk, with one end opening e
 - **Creator:** Rendergrid editors
 - **Source:** [View original source](https://rendergrid.io/blog/product-card-prompts#ar-p-l6-product-prompts-10)
 
+---
+
+### No. 22: Yellow Corset Dress Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HVU9I0MboAATtqR.jpg" width="460" alt="Yellow Corset Dress Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Soft glam fashion editorial. Young woman with short platinum blonde pixie and side-swept bangs, fair skin, flirtatious. Silver sapphire teardrop earrings, silver necklace with sapphire pendant. Sitting on navy surface staircase leaning back with parallel legs, no crossed legs, legs close together, legs must make a 90° angle, hugging herself flirtatiously with one hand with softly opened eyes , the other hand pulling up her dress hem. Blazing yellow strapless boned corset dress plunging neckline, matching blazing yellow wrist length ruched gloves, blazing yellow ankle-high boots. Solid navy backdrop, soft cold studio light, full body, soft-glam tease, clothed. No misplaced limps.
+```
+
+**[View full prompt →](./cases/yellow-corset-dress-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Nano Banana Pro
+- **Media Type:** Image
+- **Fashion Use Case:** Fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Dress
+- **Creator:** Saki H. 咲希 (@SakiH_AI)
+- **Source:** [View original source](https://x.com/SakiH_AI/status/2113662892537184363)
+
 ## 🧩 Browse Fashion Prompts by Category
 
 Explore Nano Banana Pro fashion prompts for product photography, campaign creatives, fashion lookbooks, handbag and footwear advertising, AI fashion model imagery, and other e-commerce use cases.
@@ -626,6 +797,8 @@ Discover a fashion prompt → review the result → open the complete prompt →
 - [GPT Image 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-5-fashion-prompts)
 - [GPT Image 2 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-fashion-prompts)
 - [Seedance 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-5-fashion-prompts)
+- [GPT Image 2.6 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-6-fashion-prompts)
+- [Seedance 2.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-0-fashion-prompts)
 
 ## 📚 Source & Attribution
 

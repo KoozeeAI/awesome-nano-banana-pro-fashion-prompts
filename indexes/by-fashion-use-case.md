@@ -12,10 +12,15 @@ Explore prompts by their intended fashion use case.
 
 - [Fabric Tote Product Photo](../cases/fabric-tote-product-photo.md)
 
-### Fashion Editorial (2)
+### Fashion Editorial (3)
 
+- [Embroidered Saree Fashion Editorial](../cases/embroidered-saree-fashion-editorial.md)
 - [Olive Corduroy Suit Fashion Editorial](../cases/olive-corduroy-suit-fashion-editorial.md)
 - [Sheer Black Top Fashion Editorial](../cases/sheer-black-top-fashion-editorial.md)
+
+### Fashion editorial (1)
+
+- [Yellow Corset Dress Fashion Editorial](../cases/yellow-corset-dress-fashion-editorial.md)
 
 ### Fashion lookbook editorial (1)
 
@@ -61,6 +66,18 @@ Explore prompts by their intended fashion use case.
 ### Surreal avant-garde fashion editorial (1)
 
 - [Sculptural Ice Dress Fashion Editorial](../cases/sculptural-ice-dress-fashion-editorial.md)
+
+### Surreal fashion editorial featuring a sculptural whipped cream dress (1)
+
+- [Whipped Cream Dress Surreal Fashion Editorial](../cases/whipped-cream-dress-surreal-fashion-editorial.md)
+
+### Surreal fashion editorial showcasing a dramatic silk gown and its scale, fabric, and movement (1)
+
+- [Crimson Silk Gown Surreal Fashion Editorial](../cases/crimson-silk-gown-surreal-fashion-editorial.md)
+
+### Surreal haute couture fashion editorial (1)
+
+- [Surreal Blue Floral Gown Editorial](../cases/surreal-blue-floral-gown-editorial.md)
 
 ### Surreal high-fashion editorial showcasing an iridescent sculptural gown and structured corset bodice (1)
 
